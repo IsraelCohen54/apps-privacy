@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<!--
+  Source of truth for the facts: the parking-reminders repo (the Android
+  manifest, android/app/src/main/kotlin/, lib/). Update the effective date on
+  any change, in both languages.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Parking End Reminder</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1a1c1e;
+    --muted: #5a5f66;
+    --rule: #e2e5e9;
+    --accent: #2c5f8a;
+    --card: #f5f7f9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171a;
+      --fg: #e6e8eb;
+      --muted: #a0a6ad;
+      --rule: #2a2f35;
+      --accent: #7fb3d9;
+      --card: #1c2025;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2.5rem 1.25rem 4rem;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  main { max-width: 46rem; margin: 0 auto; }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 .35rem; }
+  h2 {
+    font-size: 1.15rem; margin: 2.5rem 0 .75rem;
+    padding-top: 1.25rem; border-top: 1px solid var(--rule);
+  }
+  .meta { color: var(--muted); font-size: .9rem; margin: 0 0 2rem; }
+  .lede {
+    background: var(--card); border-inline-start: 3px solid var(--accent);
+    padding: 1rem 1.25rem; border-radius: 4px; margin: 0 0 1rem;
+  }
+  a { color: var(--accent); }
+  code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .88em; }
+  nav.lang { margin: 0 0 1.5rem; font-size: .92rem; }
+  section[dir="rtl"] { text-align: right; }
+  .divider { margin: 4rem 0 0; border: 0; border-top: 2px solid var(--rule); }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: .88rem; }
+</style>
+</head>
+<body>
+<main>
+<nav class="lang"><a href="#he" lang="he">לגרסה בעברית</a></nav>
+
+<section lang="en">
+  <h1>Privacy Policy — Parking End Reminder</h1>
+  <p class="meta">Effective 23 December 2026 · App by Israel Cohen</p>
+
+  <p class="lede">Parking End Reminder remembers where you parked and reminds you to end your paid
+  parking when you're back near the car or far away from it. To do that it uses your
+  <strong>location</strong> and, if you allow it, sees <strong>when you open your parking
+  app</strong> — also while the app is closed or not in use. This stays <strong>on your
+  phone</strong>: there is no account, no server, no analytics, no advertising and no internet
+  permission, and the app never sends your data to the developer or to anyone else.</p>
+
+  <h2>Location</h2>
+  <ul>
+    <li><strong>When you park</strong> — when you tap “I've parked here”, or open the parking app
+      you chose — the app takes your precise location once, to know where the car is.</li>
+    <li><strong>While you're parked</strong>, it asks Android (Google Play services) to tell it when
+      you leave or come back to the area around the car, or go far from it, even when the app is
+      closed or not in use. The app is told only that, not where you are, and keeps no trail of
+      your movements.</li>
+    <li><strong>When you're not parked</strong> it takes no location at all.</li>
+  </ul>
+  <p>Google Play services works out the phone's location under
+  <a href="https://policies.google.com/privacy">Google's privacy policy</a> and your phone's own
+  location settings, as it does for any app.</p>
+
+  <h2>Which app you open (optional)</h2>
+  <p>If you turn on automatic parking and allow “usage access”, the app checks, while the screen is
+  on, whether one of the parking apps <em>you chose</em> was opened, even when Parking End Reminder
+  itself is closed or not in use. It does so while waiting for your next parking, and after you went
+  far from the car or came back to it, to notice that you ended the parking. Android's permission covers all
+  apps; this app looks only for the ones you chose, ignores the rest, and stores nothing about what
+  you use. It never sees anything inside another app. Without it you tap a button when you park.</p>
+  <p>To let you choose, the app shows the list of apps installed on your phone. Only your choice is
+  kept.</p>
+
+  <h2>What the app keeps, and where</h2>
+  <p>Everything below stays in the app's private storage <strong>on your phone</strong>. It is left
+  out of Android's backup, and uninstalling the app deletes it.</p>
+  <ul>
+    <li>Where and when you parked, and your timer, until the next parking. The last ended parking is
+      kept so that “Undo” works.</li>
+    <li>Your settings and the parking apps you chose.</li>
+    <li>With Pro only: a history of your last 200 parkings (place, start and end). You can turn it
+      off, or delete it, in Settings › Parking history.</li>
+  </ul>
+  <p>If you tap “Find my car”, the car's place is handed to the maps app on your phone; if you copy
+  the history, it goes to your clipboard. Only you start either.</p>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><strong>Location, precise and all the time</strong> — as described above.</li>
+    <li><strong>Usage access</strong> (optional) — to notice that you opened your parking app.</li>
+    <li><strong>Notifications</strong> and <strong>vibration</strong> — the reminder itself.</li>
+    <li><strong>Foreground service</strong> — so Android lets the app wait for the parking app to be
+      opened. A notification shows while it does.</li>
+    <li><strong>Alarms &amp; reminders</strong> (optional) — so a parking timer rings on the
+      minute.</li>
+    <li><strong>Run at startup</strong> — to restore your reminders after the phone restarts.</li>
+    <li><strong>Google Play billing</strong> — to buy Pro through the Play Store app on your phone
+      (it needs no internet permission in this app).</li>
+  </ul>
+  <p>You can take back any of them in the phone's settings; the app then says what stopped
+  working.</p>
+
+  <h2>Buying Pro (optional)</h2>
+  <p>The app is free; Pro is one optional purchase. It is bought through <strong>Google
+  Play</strong>, which handles the payment and your payment details under its own privacy policy —
+  the app never sees a card or an account. Google Play tells the app, on your phone, that your
+  account owns Pro; the app checks that answer on the device and keeps only “Pro is on”. Nothing
+  about the purchase is sent to the developer by the app.</p>
+
+  <h2>Sharing and selling</h2>
+  <p>None. The developer receives no data from the app, so there is nothing to share, sell or hand
+  over.</p>
+
+  <h2>Please note</h2>
+  <p>The app reminds you; it does not end the parking for you and is not connected to any parking
+  company. A reminder can be late or missed, for example without reception or with location turned
+  off.</p>
+
+  <h2>Children</h2>
+  <p>The app is made for drivers. It is not directed at children, and the developer collects no
+  personal data from anyone.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, this page is updated and its effective date changes with it.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:IsraelCohen54@gmail.com">IsraelCohen54@gmail.com</a></p>
+</section>
+
+<hr class="divider">
+
+<section id="he" lang="he" dir="rtl">
+  <h1>מדיניות פרטיות — תזכורת סיום חניה</h1>
+  <p class="meta">בתוקף מ-23 בדצמבר 2026 · אפליקציה מאת ישראל כהן</p>
+
+  <p class="lede">„תזכורת סיום חניה” זוכרת איפה חניתם ומזכירה לכם לסיים את החניה בתשלום כשאתם חוזרים
+  לאזור הרכב או מתרחקים ממנו. לשם כך היא משתמשת ב<strong>מיקום</strong> שלכם, ואם תאשרו — רואה
+  <strong>מתי פתחתם את אפליקציית החניה</strong>, גם כשהאפליקציה סגורה או אינה בשימוש. המידע נשאר
+  <strong>בטלפון שלכם</strong>: אין חשבון, אין שרת, אין אנליטיקה, אין פרסומות ואין הרשאת אינטרנט,
+  והאפליקציה לעולם לא שולחת את המידע שלכם למפתח או לאף אחד אחר.</p>
+
+  <h2>מיקום</h2>
+  <ul>
+    <li><strong>כשאתם חונים</strong> — כשתקישו „חניתי כאן” או תפתחו את אפליקציית החניה שבחרתם —
+      האפליקציה לוקחת פעם אחת את המיקום המדויק שלכם, כדי לדעת איפה הרכב.</li>
+    <li><strong>בזמן החניה</strong> היא מבקשת מ-Android (שירותי Google Play) להודיע לה כשאתם יוצאים
+      מהאזור שסביב הרכב, חוזרים אליו או מתרחקים ממנו, גם כשהאפליקציה סגורה או אינה בשימוש. זה כל מה
+      שנמסר לה, לא היכן אתם, והיא לא שומרת מסלול של תנועתכם.</li>
+    <li><strong>כשאתם לא בחניה</strong> היא לא לוקחת מיקום בכלל.</li>
+  </ul>
+  <p>שירותי Google Play מחשבים את מיקום הטלפון לפי
+  <a href="https://policies.google.com/privacy">מדיניות הפרטיות של Google</a> והגדרות המיקום בטלפון,
+  כמו בכל אפליקציה.</p>
+
+  <h2>איזו אפליקציה פתחתם (לבחירתכם)</h2>
+  <p>אם תפעילו חניה אוטומטית ותאשרו „גישה לנתוני שימוש”, האפליקציה תבדוק, כשהמסך דולק, אם נפתחה
+  אחת מאפליקציות החניה <em>שבחרתם</em>, גם כש„תזכורת סיום חניה” עצמה סגורה או אינה בשימוש. היא
+  עושה זאת כשהיא מחכה לחניה הבאה, ואחרי שהתרחקתם מהרכב או חזרתם אליו, כדי לזהות שסיימתם את
+  החניה. ההרשאה של Android חלה על כל האפליקציות; האפליקציה מחפשת רק את אלה שבחרתם, מתעלמת
+  מהשאר, ולא שומרת דבר על השימוש שלכם. היא לעולם לא רואה מה קורה בתוך אפליקציה אחרת. בלי ההרשאה
+  מקישים על כפתור כשחונים.</p>
+  <p>כדי שתוכלו לבחור, האפליקציה מציגה את רשימת האפליקציות המותקנות בטלפון. נשמרת רק הבחירה
+  שלכם.</p>
+
+  <h2>מה האפליקציה שומרת, ואיפה</h2>
+  <p>כל מה שמפורט כאן נשמר באחסון הפרטי של האפליקציה <strong>בטלפון שלכם</strong>. הוא אינו נכלל
+  בגיבוי של Android, והסרת האפליקציה מוחקת אותו.</p>
+  <ul>
+    <li>איפה ומתי חניתם, והטיימר, עד החניה הבאה. החניה האחרונה שהסתיימה נשמרת כדי שאפשר יהיה
+      לבטל.</li>
+    <li>ההגדרות שלכם ואפליקציות החניה שבחרתם.</li>
+    <li>רק עם Pro: היסטוריה של 200 החניות האחרונות (מקום, התחלה וסיום). אפשר לכבות או למחוק אותה
+      בהגדרות › היסטוריית חניות.</li>
+  </ul>
+  <p>אם תקישו „ניווט לרכב”, מקום הרכב יימסר לאפליקציית המפות בטלפון; אם תעתיקו את ההיסטוריה, היא
+  תעבור ללוח ההעתקה. רק אתם מתחילים את הפעולות האלה.</p>
+
+  <h2>הרשאות</h2>
+  <ul>
+    <li><strong>מיקום, מדויק וכל הזמן</strong> — כמתואר למעלה.</li>
+    <li><strong>גישה לנתוני שימוש</strong> (לבחירתכם) — כדי לזהות שפתחתם את אפליקציית החניה.</li>
+    <li><strong>התראות</strong> ו<strong>רטט</strong> — התזכורת עצמה.</li>
+    <li><strong>שירות בחזית</strong> — כדי ש-Android יאפשר לאפליקציה לחכות לפתיחת אפליקציית החניה.
+      כל עוד היא מחכה מוצגת התראה.</li>
+    <li><strong>התראות ותזכורות</strong> (לבחירתכם) — כדי שטיימר החניה יצלצל בדיוק בזמן.</li>
+    <li><strong>הפעלה עם עליית המכשיר</strong> — כדי לשחזר את התזכורות אחרי הפעלה מחדש.</li>
+    <li><strong>חיוב דרך Google Play</strong> — כדי לקנות את Pro דרך אפליקציית חנות Play בטלפון
+      (האפליקציה לא צריכה לשם כך הרשאת אינטרנט).</li>
+  </ul>
+  <p>אפשר לבטל כל הרשאה בהגדרות הטלפון; האפליקציה תגיד מה הפסיק לעבוד.</p>
+
+  <h2>רכישת Pro (לבחירתכם)</h2>
+  <p>האפליקציה חינמית; Pro הוא רכישה אחת לבחירתכם. הרכישה נעשית דרך <strong>Google Play</strong>,
+  שמטפל בתשלום ובפרטי התשלום לפי מדיניות הפרטיות שלו — האפליקציה לעולם לא רואה כרטיס או חשבון.
+  Google Play מודיע לאפליקציה, בטלפון, שהחשבון שלכם מחזיק ב-Pro; האפליקציה בודקת את התשובה במכשיר
+  ושומרת רק „Pro פעיל”. האפליקציה לא שולחת למפתח דבר על הרכישה.</p>
+
+  <h2>שיתוף ומכירה</h2>
+  <p>אין. המפתח אינו מקבל מידע מהאפליקציה, ולכן אין מה לשתף, למכור או למסור.</p>
+
+  <h2>לתשומת לבכם</h2>
+  <p>האפליקציה מזכירה; היא לא מסיימת את החניה במקומכם ואינה קשורה לאף חברת חניה. תזכורת עלולה להגיע
+  באיחור או לא להגיע, למשל בלי קליטה או כשהמיקום כבוי.</p>
+
+  <h2>ילדים</h2>
+  <p>האפליקציה מיועדת לנהגים. היא אינה מיועדת לילדים, והמפתח אינו אוסף מידע אישי מאף אחד.</p>
+
+  <h2>שינויים</h2>
+  <p>אם המדיניות תשתנה, העמוד הזה יעודכן ותאריך התוקף שלו ישתנה איתו.</p>
+
+  <h2>יצירת קשר</h2>
+  <p>שאלות על המדיניות: <a href="mailto:IsraelCohen54@gmail.com" dir="ltr">IsraelCohen54@gmail.com</a></p>
+</section>
+
+<footer>
+  <a href="../">All app privacy policies</a>
+</footer>
+</main>
+</body>
+</html>
