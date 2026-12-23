@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="uz" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeatChat Keeper — Telegram guruhlarini toza saqlaydi</title>
+<meta name="description" content="Oldi-sotdi, ijara, ish va muloqot guruhlari uchun bepul Telegram bot. Takroriy postlarni oʻchiradi (bir xil matn, havola yoki rasm), har bir kishining postlarini cheklaydi va taklif havolalarini bloklaydi. Guruhda ortiqcha bot xabarlari boʻlmaydi.">
+<link rel="canonical" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/uz/">
+<link rel="alternate" hreflang="en" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/">
+<link rel="alternate" hreflang="he" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/he/">
+<link rel="alternate" hreflang="ru" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/ru/">
+<link rel="alternate" hreflang="uk" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/uk/">
+<link rel="alternate" hreflang="ar" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/ar/">
+<link rel="alternate" hreflang="es" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/es/">
+<link rel="alternate" hreflang="pt" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/pt/">
+<link rel="alternate" hreflang="tr" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/tr/">
+<link rel="alternate" hreflang="id" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/id/">
+<link rel="alternate" hreflang="uz" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/uz/">
+<link rel="alternate" hreflang="x-default" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/">
+<meta property="og:title" content="NeatChat Keeper — Telegram guruhlarini toza saqlaydi">
+<meta property="og:description" content="Oldi-sotdi, ijara, ish va muloqot guruhlari uchun bepul Telegram bot. Takroriy postlarni oʻchiradi (bir xil matn, havola yoki rasm), har bir kishining postlarini cheklaydi va taklif havolalarini bloklaydi. Guruhda ortiqcha bot xabarlari boʻlmaydi.">
+<meta property="og:image" content="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/logo-512.png">
+<meta property="og:url" content="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/uz/">
+<link rel="icon" href="../logo-512.png">
+<style>
+:root {
+    --bg: #ffffff; --fg: #1a1c1e; --muted: #5a5f66;
+    --rule: #e2e5e9; --accent: #2c5f8a; --card: #f5f7f9; --button: #1b6fd8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171a; --fg: #e6e8eb; --muted: #a0a6ad;
+      --rule: #2a2f35; --accent: #7fb3d9; --card: #1c2025; --button: #1b6fd8;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 2.5rem 1.25rem 4rem;
+    background: var(--bg); color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  main { max-width: 40rem; margin: 0 auto; }
+  header { display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem; }
+  header img { width: 72px; height: 72px; border-radius: 50%; flex: none; }
+  h1 { font-size: 1.6rem; margin: 0; }
+  .tagline { color: var(--muted); margin: .15rem 0 0; }
+  nav { margin: 1rem 0 2rem; }
+  nav { display: flex; flex-wrap: wrap; gap: .35rem 1rem; }
+  nav a { color: var(--accent); text-decoration: none; }
+  section { border-top: 1px solid var(--rule); padding-top: 1.5rem; margin-top: 2rem; }
+  h2 { font-size: 1.1rem; margin: 1.5rem 0 .5rem; }
+  ul { padding-inline-start: 1.25rem; }
+  li { margin: .3rem 0; }
+  .presets { display: grid; gap: .6rem; padding: 0; list-style: none; }
+  .presets li { background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: .7rem .9rem; margin: 0; }
+  .presets b { display: block; }
+  .cta { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.25rem 0 .5rem; }
+  .cta a {
+    display: inline-block; padding: .7rem 1.1rem; border-radius: 8px; font-weight: 600; text-decoration: none;
+    border: 1px solid var(--rule); color: var(--accent);
+  }
+  .cta a.primary { background: var(--button); border-color: var(--button); color: #fff; }
+  .small { color: var(--muted); font-size: .9rem; }
+  a { color: var(--accent); }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: .88rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="../logo-512.png" alt="">
+    <div>
+      <h1>NeatChat Keeper</h1>
+      <p class="tagline">Telegram guruhlarini toza saqlaydi · <a href="https://t.me/NeatChatKeeperBot?start=src_web_uz" dir="ltr">@NeatChatKeeperBot</a></p>
+    </div>
+  </header>
+  <nav><a lang="en" hreflang="en" href="../">English</a><a lang="he" hreflang="he" href="../he/">עברית</a><a lang="ru" hreflang="ru" href="../ru/">Русский</a><a lang="uk" hreflang="uk" href="../uk/">Українська</a><a lang="ar" hreflang="ar" href="../ar/">العربية</a><a lang="es" hreflang="es" href="../es/">Español</a><a lang="pt" hreflang="pt" href="../pt/">Português</a><a lang="tr" hreflang="tr" href="../tr/">Türkçe</a><a lang="id" hreflang="id" href="../id/">Bahasa Indonesia</a><b lang="uz">Oʻzbekcha</b></nav>
+
+  <p>Bir xil narsa qayta-qayta joylanadigan har qanday guruh uchun: oldi-sotdi, ijara, ish, tanishuv anketalari, tadbirlar va muloqot guruhlari.</p>
+  <div class="cta">
+    <a class="primary" href="https://t.me/NeatChatKeeperBot?startgroup=src_web_uz&amp;admin=delete_messages">➕ Guruhga qoʻshish</a>
+    <a href="https://t.me/NeatChatKeeperBot?start=src_web_uz">Botni ochish</a>
+  </div>
+  <ul>
+      <li><b>Bir xil post qanchalik tez-tez chiqishini siz belgilaysiz.</b> Kuniga, haftasiga yoki oyiga bir marta: undan oldin joylangan bir xil matn, havola, rasm yoki fayl oʻchiriladi. Yangi matnli va yangi rasmli eʼlon yangi post hisoblanadi.</li>
+      <li><b>Guruhda ortiqcha bot xabarlari boʻlmaydi.</b> Sababini faqat posti oʻchirilgan odam koʻradi. Guruhda bu haqda hech narsa yozilmaydi.</li>
+      <li><b>Avval sinab koʻring.</b> 24 soat davomida bot hech narsani oʻchirmaydi va oʻchirgan boʻlardi degan har bir postning nusxasini sizga (yoki jurnalni oladigan administratorga) yuboradi.</li>
+      <li><b>Qaytarish mumkin.</b> /log yuboring: har bir oʻchirilgan postning nusxasi «Tiklash» tugmasi bilan sizga keladi.</li>
+      <li><b>Cheklov va havolalar.</b> Har bir kishi kuniga nechta post joylashini belgilang, boshqa guruhlarning taklif havolalarini bloklang yoki faqat oʻzingiz tasdiqlagan saytlarga ruxsat bering.</li>
+      <li><b>Boshqa botlaringiz bilan birga ishlaydi.</b> U bitta ishni bajaradi, shuning uchun salomlashuv yoki kapcha botingiz qolaversin.</li>
+  </ul>
+
+  <h2>Bir bosishda boshlang</h2>
+  <ul class="presets">
+      <li><b>📋 Eʼlonlar guruhi</b>Savdo, ijara, ish, tanishuv uchun… 7 kun ichidagi takrorlar oʻchiriladi, taklif havolalari bloklanadi.</li>
+      <li><b>💬 Muloqot guruhi</b>3 kun ichidagi takrorlar oʻchiriladi; qisqa matnlar tekshirilmaydi; havolalar erkin.</li>
+      <li><b>🛡 Qatʼiy</b>14 kun ichidagi takrorlar oʻchiriladi, har bir kishiga kuniga 3 tagacha post, taklif havolalari bloklanadi.</li>
+      <li><b>🧪 24 soat oʻchirmasdan sinash</b>Botni yoqishdan oldin u nimani oʻchirishini koʻring.</li>
+  </ul>
+  <p>Asosiy imkoniyatlar bepul. Pulli tarif boshlanganda bot faol boʻlgan guruhlar bu tarifdan 3 oy bepul foydalanadi (tafsilotlar shartlarda). Har bir guruh oʻzi foydalanib kelayotgan barcha bepul imkoniyatlarni saqlab qoladi.</p>
+
+  <h2 id="rules">Kimning takrorlari hisoblanadi: aniq qoidalar</h2>
+  <ul>
+      <li><b>Avto (tavsiya etiladi):</b> Matn oʻsha odamning oʻzidan kelsa takror hisoblanadi; uzun matn (100 va undan ortiq belgi) esa istalgan odamdan. Toʻliq havola (sahifa manzili bilan) istalgan odamdan; sayt nomining oʻzi yoki aloqa havolasi (example.com, wa.me, t.me/name) esa faqat oʻsha odamning oʻzidan va faqat postning oʻz matni, rasmi yoki mahsulot havolasi boʻlmasa. Rasm yoki fayl oʻsha odamdan kelsa, har doim takror hisoblanadi, boshqa odamdan kelsa, faqat matni bir xil yoki matnsiz boʻlsa.</li>
+      <li><b>Faqat oʻziniki:</b> Faqat odamning oʻz takrorlari.</li>
+      <li><b>Hammaniki:</b> Istalgan odam postining takrori.</li>
+  </ul>
+  <p class="small">Eng kam uzunlikdan (standart: 15 belgi) qisqa matnlar hech qachon takror hisoblanmaydi, faqat matnli javoblarda esa matn takrori tekshirilmaydi. Har bir eʼlonda ishlatiladigan rasm (masalan, doʻkon logotipi) takror hisoblanadi; albomda faqat oʻsha rasm oʻchiriladi, matn shu rasmga biriktirilgan boʻlsa, u ham birga oʻchadi. Qayta yuklangan oʻsha rasm yangi hisoblanishi mumkin.</p>
+
+  <h2 id="privacy">Maxfiylik haqida qisqacha</h2>
+  <ul>
+      <li>Bot xabarlar, rasmlar, ismlar yoki telefon raqamlarini hech qachon saqlamaydi. U bir tomonlama raqamli izlarni (xesh) va ID raqamlarini saqlaydi.</li>
+      <li>Koʻpchilik guruhlarda postlar haqidagi maʼlumot 30 kun ichida oʻchiriladi. Sizga bogʻliq maʼlumotni oʻchirish uchun botga /forgetme yuboring.</li>
+      <li>Reklama yoʻq, maʼlumot sotilmaydi, sunʼiy intellekt oʻqitilmaydi.</li>
+  </ul>
+
+  <footer>
+    <a href="../../">Toʻliq maxfiylik siyosati</a> (ingliz tilida) · <a href="../../terms/">Foydalanish shartlari</a> (ingliz tilida) · <a href="mailto:hartk11@gmail.com">hartk11@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>

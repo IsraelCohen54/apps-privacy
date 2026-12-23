@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeatChat Keeper — שומר על קבוצות טלגרם נקיות</title>
+<meta name="description" content="בוט טלגרם חינמי לקבוצות קנייה ומכירה, השכרות, עבודות וקהילות. מוחק פרסומים חוזרים (אותו טקסט, קישור או תמונה), מגביל פרסומים לאדם וחוסם קישורי הזמנה. בלי רעש של בוט בקבוצה.">
+<link rel="canonical" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/he/">
+<link rel="alternate" hreflang="en" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/">
+<link rel="alternate" hreflang="he" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/he/">
+<link rel="alternate" hreflang="ru" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/ru/">
+<link rel="alternate" hreflang="uk" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/uk/">
+<link rel="alternate" hreflang="ar" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/ar/">
+<link rel="alternate" hreflang="es" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/es/">
+<link rel="alternate" hreflang="pt" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/pt/">
+<link rel="alternate" hreflang="tr" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/tr/">
+<link rel="alternate" hreflang="id" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/id/">
+<link rel="alternate" hreflang="uz" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/uz/">
+<link rel="alternate" hreflang="x-default" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/">
+<meta property="og:title" content="NeatChat Keeper — שומר על קבוצות טלגרם נקיות">
+<meta property="og:description" content="בוט טלגרם חינמי לקבוצות קנייה ומכירה, השכרות, עבודות וקהילות. מוחק פרסומים חוזרים (אותו טקסט, קישור או תמונה), מגביל פרסומים לאדם וחוסם קישורי הזמנה. בלי רעש של בוט בקבוצה.">
+<meta property="og:image" content="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/logo-512.png">
+<meta property="og:url" content="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/he/">
+<link rel="icon" href="../logo-512.png">
+<style>
+:root {
+    --bg: #ffffff; --fg: #1a1c1e; --muted: #5a5f66;
+    --rule: #e2e5e9; --accent: #2c5f8a; --card: #f5f7f9; --button: #1b6fd8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171a; --fg: #e6e8eb; --muted: #a0a6ad;
+      --rule: #2a2f35; --accent: #7fb3d9; --card: #1c2025; --button: #1b6fd8;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 2.5rem 1.25rem 4rem;
+    background: var(--bg); color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  main { max-width: 40rem; margin: 0 auto; }
+  header { display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem; }
+  header img { width: 72px; height: 72px; border-radius: 50%; flex: none; }
+  h1 { font-size: 1.6rem; margin: 0; }
+  .tagline { color: var(--muted); margin: .15rem 0 0; }
+  nav { margin: 1rem 0 2rem; }
+  nav { display: flex; flex-wrap: wrap; gap: .35rem 1rem; }
+  nav a { color: var(--accent); text-decoration: none; }
+  section { border-top: 1px solid var(--rule); padding-top: 1.5rem; margin-top: 2rem; }
+  h2 { font-size: 1.1rem; margin: 1.5rem 0 .5rem; }
+  ul { padding-inline-start: 1.25rem; }
+  li { margin: .3rem 0; }
+  .presets { display: grid; gap: .6rem; padding: 0; list-style: none; }
+  .presets li { background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: .7rem .9rem; margin: 0; }
+  .presets b { display: block; }
+  .cta { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.25rem 0 .5rem; }
+  .cta a {
+    display: inline-block; padding: .7rem 1.1rem; border-radius: 8px; font-weight: 600; text-decoration: none;
+    border: 1px solid var(--rule); color: var(--accent);
+  }
+  .cta a.primary { background: var(--button); border-color: var(--button); color: #fff; }
+  .small { color: var(--muted); font-size: .9rem; }
+  a { color: var(--accent); }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: .88rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="../logo-512.png" alt="">
+    <div>
+      <h1>NeatChat Keeper</h1>
+      <p class="tagline">שומר על קבוצות טלגרם נקיות · <a href="https://t.me/NeatChatKeeperBot?start=src_web_he" dir="ltr">@NeatChatKeeperBot</a></p>
+    </div>
+  </header>
+  <nav><a lang="en" hreflang="en" href="../">English</a><b lang="he">עברית</b><a lang="ru" hreflang="ru" href="../ru/">Русский</a><a lang="uk" hreflang="uk" href="../uk/">Українська</a><a lang="ar" hreflang="ar" href="../ar/">العربية</a><a lang="es" hreflang="es" href="../es/">Español</a><a lang="pt" hreflang="pt" href="../pt/">Português</a><a lang="tr" hreflang="tr" href="../tr/">Türkçe</a><a lang="id" hreflang="id" href="../id/">Bahasa Indonesia</a><a lang="uz" hreflang="uz" href="../uz/">Oʻzbekcha</a></nav>
+
+  <p>לכל קבוצה שבה מפרסמים את אותו דבר שוב ושוב: קנייה ומכירה, השכרות, עבודות, פרופילי היכרויות, אירועים וקהילות.</p>
+  <div class="cta">
+    <a class="primary" href="https://t.me/NeatChatKeeperBot?startgroup=src_web_he&amp;admin=delete_messages">➕ הוספה לקבוצה</a>
+    <a href="https://t.me/NeatChatKeeperBot?start=src_web_he">פתיחת הבוט</a>
+  </div>
+  <ul>
+      <li><b>אתם מחליטים כל כמה זמן אותו פרסום יכול להופיע.</b> פעם ביום, בשבוע או בחודש: אותו טקסט, קישור, תמונה או קובץ שמתפרסם לפני הזמן נמחק. מודעה עם מילים חדשות ותמונה חדשה נחשבת פרסום חדש.</li>
+      <li><b>בלי רעש של בוט בקבוצה.</b> רק מי שהפרסום שלו נמחק רואה למה. שום הודעה על כך לא מתפרסמת בקבוצה.</li>
+      <li><b>קודם מנסים.</b> במשך 24 שעות הבוט לא מוחק כלום ושולח לכם (או למנהל שמקבל את היומן) עותק של כל פרסום שהיה מוחק.</li>
+      <li><b>אפשר לבטל.</b> שלחו /log ותקבלו עותק של כל פרסום שנמחק, עם כפתור שחזור.</li>
+      <li><b>מגבלות וקישורים.</b> קבעו כמה פרסומים מותרים לאדם ביום, חסמו קישורי הזמנה לקבוצות אחרות, או התירו רק אתרים שאישרתם.</li>
+      <li><b>עובד לצד הבוטים האחרים שלכם.</b> הוא עושה דבר אחד, אז אפשר להשאיר את בוט קבלת הפנים או האימות.</li>
+  </ul>
+
+  <h2>מתחילים בלחיצה אחת</h2>
+  <ul class="presets">
+      <li><b>📋 מודעות ופרסומים</b>למכירות, השכרות, עבודות, היכרויות… פרסומים שחוזרים בתוך 7 ימים נמחקים; קישורי הזמנה נחסמים.</li>
+      <li><b>💬 קהילה ושיחות</b>פרסומים שחוזרים בתוך 3 ימים נמחקים; טקסטים קצרים לא נבדקים; קישורים חופשיים.</li>
+      <li><b>🛡 מחמיר</b>פרסומים שחוזרים בתוך 14 ימים נמחקים, עד 3 פרסומים לאדם ביום, קישורי הזמנה נחסמים.</li>
+      <li><b>🧪 ניסיון 24 שעות בלי למחוק</b>רואים מה הבוט היה מוחק לפני שמפעילים אותו.</li>
+  </ul>
+  <p>התכונות הבסיסיות בחינם. קבוצות שהבוט פעיל בהן כשהמסלול בתשלום מתחיל מקבלות 3 חודשים ממנו בחינם (הפרטים בתנאי השימוש). כל קבוצה שומרת על כל תכונה חינמית שהיא כבר משתמשת בה.</p>
+
+  <h2 id="rules">חזרות של מי נחשבות: הכללים המדויקים</h2>
+  <ul>
+      <li><b>אוטומטי (מומלץ):</b> טקסט נחשב חוזר מאותו אדם, וטקסט ארוך (100+ תווים) מכל אחד. קישור מלא (עם נתיב לעמוד) מכל אחד; שם אתר בלבד או קישור ליצירת קשר (example.com, wa.me, t.me/name) רק מאותו אדם, ורק כשאין לפרסום טקסט, תמונה או קישור למוצר משלו. תמונה או קובץ מאותו אדם תמיד, ומאדם אחר רק עם אותן מילים או בלי מילים.</li>
+      <li><b>אותו אדם:</b> רק חזרות של האדם עצמו.</li>
+      <li><b>כל אחד:</b> חזרה על פרסום של כל אחד.</li>
+  </ul>
+  <p class="small">טקסט קצר מהאורך המינימלי (15 תווים כברירת מחדל) אף פעם לא נחשב חוזר, ובתגובות בטקסט בלבד לא בודקים טקסט חוזר. תמונה שמופיעה בכל מודעה, כמו לוגו של חנות, נחשבת חזרה; באלבום נמחקת רק התמונה הזו, יחד עם הטקסט אם הוא צמוד אליה. אותה תמונה שמועלית מחדש עשויה להיחשב חדשה.</p>
+
+  <h2 id="privacy">פרטיות בקצרה</h2>
+  <ul>
+      <li>הבוט אף פעם לא שומר הודעות, תמונות, שמות או מספרי טלפון. הוא שומר טביעות חד-כיווניות (גיבוב) ומספרי מזהה.</li>
+      <li>ברוב הקבוצות, מידע על פרסומים נמחק תוך 30 יום. שלחו /forgetme לבוט כדי למחוק את מה שקשור אליכם.</li>
+      <li>בלי פרסומות, בלי מכירת מידע, בלי אימון בינה מלאכותית.</li>
+  </ul>
+
+  <footer>
+    <a href="../../#he">מדיניות הפרטיות המלאה</a> · <a href="../../terms/#he">תנאי שימוש</a> · <a href="mailto:hartk11@gmail.com">hartk11@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
