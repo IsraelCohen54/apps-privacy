@@ -17,6 +17,7 @@ index.html                    → landing page (lists the apps)
 zmanim-alarm/index.html       → https://israelcohen54.github.io/apps-privacy/zmanim-alarm/
 beholy/index.html             → https://israelcohen54.github.io/apps-privacy/beholy/
 beholy/terms/index.html       → https://israelcohen54.github.io/apps-privacy/beholy/terms/
+jhousehold/terms/index.html   → https://israelcohen54.github.io/apps-privacy/jhousehold/terms/
 daily-wallpaper/index.html    → https://israelcohen54.github.io/apps-privacy/daily-wallpaper/
 healthy-reminders/index.html  → https://israelcohen54.github.io/apps-privacy/healthy-reminders/
 neatchat-keeper/index.html    → https://israelcohen54.github.io/apps-privacy/neatchat-keeper/
