@@ -89,8 +89,8 @@
   on, whether one of the parking apps <em>you chose</em> was opened, even when Parking End Reminder
   itself is closed or not in use. It does so while waiting for your next parking, and after you went
   far from the car or came back to it, to notice that you ended the parking. Android's permission covers all
-  apps; this app looks only for the ones you chose, ignores the rest, and stores nothing about what
-  you use. It never sees anything inside another app. Without it you tap a button when you park.</p>
+  apps; this app looks only for the ones you chose, ignores the rest, and keeps only which
+  of them you parked with and when it last looked. It never sees anything inside another app. Without it you tap a button when you park.</p>
   <p>To let you choose, the app shows the list of apps installed on your phone. Only your choice is
   kept.</p>
 
@@ -98,7 +98,7 @@
   <p>Everything below stays in the app's private storage <strong>on your phone</strong>. It is left
   out of Android's backup, and uninstalling the app deletes it.</p>
   <ul>
-    <li>Where and when you parked, and your timer, until the next parking. The last ended parking is
+    <li>Where and when you parked, with which parking app, and your timer, until the next parking. The last ended parking is
       kept so that “Undo” works.</li>
     <li>Your settings and the parking apps you chose.</li>
     <li>With Pro only: a history of your last 200 parkings (place, start and end). You can turn it
@@ -180,7 +180,7 @@
   אחת מאפליקציות החניה <em>שבחרתם</em>, גם כש„תזכורת סיום חניה” עצמה סגורה או אינה בשימוש. היא
   עושה זאת כשהיא מחכה לחניה הבאה, ואחרי שהתרחקתם מהרכב או חזרתם אליו, כדי לזהות שסיימתם את
   החניה. ההרשאה של Android חלה על כל האפליקציות; האפליקציה מחפשת רק את אלה שבחרתם, מתעלמת
-  מהשאר, ולא שומרת דבר על השימוש שלכם. היא לעולם לא רואה מה קורה בתוך אפליקציה אחרת. בלי ההרשאה
+  מהשאר, ושומרת רק עם איזו מהן חניתם ומתי בדקה לאחרונה. היא לעולם לא רואה מה קורה בתוך אפליקציה אחרת. בלי ההרשאה
   מקישים על כפתור כשחונים.</p>
   <p>כדי שתוכלו לבחור, האפליקציה מציגה את רשימת האפליקציות המותקנות בטלפון. נשמרת רק הבחירה
   שלכם.</p>
@@ -189,7 +189,7 @@
   <p>כל מה שמפורט כאן נשמר באחסון הפרטי של האפליקציה <strong>בטלפון שלכם</strong>. הוא אינו נכלל
   בגיבוי של Android, והסרת האפליקציה מוחקת אותו.</p>
   <ul>
-    <li>איפה ומתי חניתם, והטיימר, עד החניה הבאה. החניה האחרונה שהסתיימה נשמרת כדי שאפשר יהיה
+    <li>איפה ומתי חניתם, עם איזו אפליקציית חניה, והטיימר, עד החניה הבאה. החניה האחרונה שהסתיימה נשמרת כדי שאפשר יהיה
       לבטל.</li>
     <li>ההגדרות שלכם ואפליקציות החניה שבחרתם.</li>
     <li>רק עם Pro: היסטוריה של 200 החניות האחרונות (מקום, התחלה וסיום). אפשר לכבות או למחוק אותה
