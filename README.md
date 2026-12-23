@@ -18,6 +18,7 @@ zmanim-alarm/index.html       → https://israelcohen54.github.io/apps-privacy/z
 beholy/index.html             → https://israelcohen54.github.io/apps-privacy/beholy/
 healthy-reminders/index.html  → https://israelcohen54.github.io/apps-privacy/healthy-reminders/
 neatchat-keeper/index.html    → https://israelcohen54.github.io/apps-privacy/neatchat-keeper/
+parking-reminder/index.html   → https://israelcohen54.github.io/apps-privacy/parking-reminder/
 ```
 
 ## Adding an app
