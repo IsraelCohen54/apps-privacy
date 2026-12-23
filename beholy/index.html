@@ -57,16 +57,16 @@
 <main>
 
 <h1>Privacy Policy — Beholy</h1>
-<p class="meta">Effective 2 November 2026 · Applies to the Android app <strong>Beholy</strong> (<code>io.github.israelcohen54.beholy</code>)</p>
+<p class="meta">Effective 23 December 2026 · Applies to the Android app <strong>Beholy</strong> (<code>io.github.israelcohen54.beholy</code>)</p>
 
 <p class="lede"><strong>Beholy collects no personal data.</strong> It has no user accounts, no analytics, no advertising and no servers. What you write and mark stays on your phone: the released app is built without the internet permission, so it cannot send anything anywhere. The only exceptions are your phone's own backups, if you use them (see <a href="#backup">Backup</a>), and the optional one-time purchase, which Google Play handles (see <a href="#purchase">The garden's one-time unlock</a>).</p>
 
 <h2>What the app keeps on your device</h2>
 <p>To work, Beholy stores the following in its own private storage on your phone. None of it leaves the device through the app.</p>
 <ul>
-  <li><strong>Your practices</strong> — what you write, and the details you choose for each one (which days, an optional time, how hard it is, its area).</li>
-  <li><strong>Your marks</strong> — each time you mark a practice (or undo a mark), with its date and time; and the short note you write when you make up a missed day.</li>
-  <li><strong>Your settings</strong> — language, form of address, the app's look and its theme; whether the garden is on, and your bedtime.</li>
+  <li><strong>Your good deeds</strong> — what you write, and the details you choose for each one (which days, an optional time and reminder, how hard it is, its area), including those you keep for later.</li>
+  <li><strong>Your marks</strong> — each time you mark a good deed (or undo a mark), with its date and time, and when a streak begins or ends.</li>
+  <li><strong>Your settings</strong> — language, form of address, the app's look and its theme; the order of the list; the city, candle-lighting minutes and end of Shabbat you choose; whether the garden is on, your bedtime, and whether you said you shared the app.</li>
   <li><strong>The garden's nights</strong> — for each night it watched, whether the phone stayed locked until morning, or the time it was first opened.</li>
   <li><strong>The garden's purchase record</strong>, if you buy the unlock — the signed record Google Play gives the app (see below).</li>
   <li><strong>Which achievement medals you have already been shown</strong>, so the same one is not announced twice.</li>
@@ -80,8 +80,11 @@
 <h3>The garden</h3>
 <p>If you turn on the garden, a tree grows on the nights you leave the phone alone. Every night, from the bedtime you choose and for eight hours, the app notes on the phone whether the phone is unlocked. To leave calls out, it checks only whether a call is in progress, from the phone's audio state; it does not read who is calling, phone numbers or call history. At bedtime the garden opens over the lock screen. Nothing about your nights leaves the phone.</p>
 
+<h3>Reminders</h3>
+<p>If you ask to be reminded of a good deed at its time, the phone shows a notification with its name and a button to mark it. The app prepares and shows it on the phone itself; nothing is sent. Depending on your phone's settings, the name may be seen on the lock screen.</p>
+
 <h3>Home-screen widget</h3>
-<p>If you add Beholy's widget to your home screen, it shows today's practices there (their titles, how many are kept, and your streak's day) and lets you mark them. Anyone who can see your home screen can see them. The widget reads its contents from the app's private storage on the phone, where the app also notes your phone's language for it.</p>
+<p>If you add Beholy's widget to your home screen, it shows today's good deeds there (their titles, how many are kept, and your streak's day) and lets you mark them. Anyone who can see your home screen can see them. The widget reads its contents from the app's private storage on the phone, where the app also notes your phone's language for it.</p>
 
 <h2>What the app collects: nothing</h2>
 <p>There is no sign-in, no usage tracking, no crash reporting, no advertising identifier and no third-party SDK that gathers data. Nothing is sent to us or to anyone else. On Android this is enforced by the operating system: <strong>the released app is built without the internet permission</strong>, so it cannot open a network connection.</p>
@@ -100,13 +103,13 @@
 <div class="wrap">
 <table>
   <tr><th>Permission</th><th>Why</th></tr>
-  <tr><td>Notifications</td><td>The garden's bedtime call, and a quiet note while it watches the night.</td></tr>
-  <tr><td>Alarms &amp; reminders</td><td>Begin each night exactly at your bedtime, even with the app closed.</td></tr>
+  <tr><td>Notifications</td><td>The garden's bedtime call, a quiet note while it watches the night, and the reminders you ask for.</td></tr>
+  <tr><td>Alarms &amp; reminders</td><td>Begin each night exactly at your bedtime, and show each reminder on time, even with the app closed.</td></tr>
   <tr><td>Full-screen notifications</td><td>Open the garden over the lock screen at bedtime.</td></tr>
   <tr><td>Foreground service (special use)</td><td>The night's watch: for eight hours from bedtime, note whether the phone is unlocked.</td></tr>
   <tr><td>Display over other apps (optional)</td><td>Let the garden open by itself at bedtime, and come back when the screen goes off.</td></tr>
   <tr><td>Google Play billing</td><td>The garden's one-time unlock, through Google Play.</td></tr>
-  <tr><td>Run at startup</td><td>Keep the widget up to date and the garden's bedtime set after the phone restarts.</td></tr>
+  <tr><td>Run at startup</td><td>Keep the widget up to date, and the garden's bedtime and your reminders set, after the phone restarts.</td></tr>
   <tr><td>Wake lock &amp; foreground service</td><td>Added by Android's background-work library, so a mark made from the widget is finished and saved even when the app is closed.</td></tr>
   <tr><td>View network state</td><td>Added by the same library. It can only tell whether the phone is connected; without the internet permission the app cannot connect.</td></tr>
 </table>
@@ -131,16 +134,16 @@
 
 <section dir="rtl" lang="he">
 <h2>מדיניות פרטיות — Beholy</h2>
-<p class="meta">בתוקף מ-2 בנובמבר 2026</p>
+<p class="meta">בתוקף מ-23 בדצמבר 2026</p>
 
 <p class="lede"><strong>Beholy אינה אוספת נתונים אישיים.</strong> אין בה חשבונות משתמש, אין מעקב שימוש, אין פרסומות ואין שרתים. מה שנכתב ומסומן בה נשאר בטלפון: הגרסה המופצת נבנית ללא הרשאת אינטרנט, ולכן אין באפשרותה לשלוח דבר לשום מקום. היוצאים מן הכלל היחידים הם הגיבויים של הטלפון עצמו, אם משתמשים בהם (ראו "גיבוי" למטה), והרכישה החד-פעמית, שאינה חובה, שמתבצעת דרך Google Play (ראו "פתיחת הגן ברכישה חד-פעמית").</p>
 
 <h3>מה נשמר במכשיר</h3>
-<p>כדי לפעול, האפליקציה שומרת באחסון הפרטי שלה בטלפון:</p>
+<p>כדי לפעול, האפליקציה שומרת באחסון הפרטי שלה בטלפון את הדברים האלה. דבר מהם אינו יוצא מהמכשיר דרך האפליקציה.</p>
 <ul>
-  <li><strong>ההנהגות</strong> — מה שנכתב, והפרטים שנבחרו לכל אחת (באילו ימים, שעה אם נקבעה, רמת הקושי, התחום).</li>
-  <li><strong>הסימונים</strong> — כל סימון של הנהגה (או ביטולו), עם התאריך והשעה; וההערה הקצרה שנכתבת בהשלמת יום שהוחמץ.</li>
-  <li><strong>ההגדרות</strong> — שפה, צורת פנייה, המראה וערכת הנושא; האם הגן פועל, ושעת השינה.</li>
+  <li><strong>המעשים הטובים</strong> — מה שנכתב, והפרטים שנבחרו לכל אחד (באילו ימים, שעה ותזכורת אם נקבעו, רמת הקושי, התחום), כולל אלה שנשמרו לעתיד.</li>
+  <li><strong>הסימונים</strong> — כל סימון של מעשה טוב (או ביטולו), עם התאריך והשעה, ומתי רצף מתחיל או מסתיים.</li>
+  <li><strong>ההגדרות</strong> — שפה, צורת פנייה, המראה וערכת הנושא; סדר הרשימה; העיר, דקות הדלקת הנרות וצאת השבת שנבחרו; האם הגן פועל, שעת השינה, והאם צוין שהאפליקציה שותפה.</li>
   <li><strong>הלילות של הגן</strong> — לכל לילה שנצפה: האם הטלפון נשאר נעול עד הבוקר, או מתי נפתח לראשונה.</li>
   <li><strong>רשומת הרכישה של הגן</strong>, אם רוכשים — הרשומה החתומה ש-Google Play מוסרת לאפליקציה (ראו למטה).</li>
   <li><strong>אילו הישגים כבר הוצגו</strong>, כדי שאותו הישג לא יוכרז פעמיים.</li>
@@ -149,10 +152,11 @@
 <p>האור, הדרגות, הרצפים, ההישגים, השיאים והעץ של הגן אינם נשמרים כשלעצמם; הם מחושבים בטלפון מתוך הסימונים והלילות בכל פעם מחדש.</p>
 <p>זמני השבת והחג מחושבים במכשיר, לפי לוח השנה המובנה באפליקציה והעיר שנבחרה (וכשלא נבחרה, לפי אזור הזמן של הטלפון: בשעון ישראל, לפי זמני ירושלים). הגן מצייר יום ולילה לפי אותה עיר או אזור זמן. האפליקציה אינה מבקשת, קוראת או משתמשת במיקום.</p>
 <p>אם מפעילים את הגן, עץ גדל בלילות שבהם הטלפון לא נפתח. בכל לילה, משעת השינה שנבחרה ולמשך שמונה שעות, האפליקציה רושמת בטלפון אם הטלפון נפתח. כדי ששיחות לא ייחשבו, היא בודקת רק אם מתקיימת שיחה, לפי מצב השמע של הטלפון; היא אינה קוראת מי מתקשר, מספרי טלפון או היסטוריית שיחות. בשעת השינה הגן נפתח מעל מסך הנעילה. דבר מהלילות אינו יוצא מהטלפון.</p>
-<p>אם מוסיפים את הווידג'ט של Beholy למסך הבית, הוא מציג שם את ההנהגות של היום (שמותיהן, כמה סומנו, והיום ברצף) ומאפשר לסמן אותן. כל מי שרואה את מסך הבית רואה גם אותם. הווידג'ט קורא את תוכנו מהאחסון הפרטי של האפליקציה, ושם היא גם רושמת עבורו את שפת הטלפון.</p>
+<p>אם מבקשים תזכורת למעשה טוב בשעה שלו, הטלפון מציג התראה עם שמו וכפתור לסימון. האפליקציה מכינה ומציגה אותה בטלפון עצמו, ודבר אינו נשלח. לפי הגדרות הטלפון, ייתכן שהשם ייראה גם במסך הנעילה.</p>
+<p>אם מוסיפים את הווידג'ט של Beholy למסך הבית, הוא מציג שם את המעשים הטובים של היום (שמותיהם, כמה סומנו, והיום ברצף) ומאפשר לסמן אותם. כל מי שרואה את מסך הבית רואה גם אותם. הווידג'ט קורא את תוכנו מהאחסון הפרטי של האפליקציה, ושם היא גם רושמת עבורו את שפת הטלפון.</p>
 
 <h3>מה נאסף: כלום</h3>
-<p>אין התחברות, אין מעקב שימוש, אין דיווח קריסות, אין מזהי פרסום ואין ערכות פיתוח של צד שלישי האוספות מידע. באנדרואיד הדבר נאכף ברמת מערכת ההפעלה: <strong>הגרסה המופצת נבנית ללא הרשאת אינטרנט</strong>, ולכן אין באפשרותה לפתוח חיבור לרשת.</p>
+<p>אין התחברות, אין מעקב שימוש, אין דיווח קריסות, אין מזהי פרסום ואין ערכות פיתוח של צד שלישי האוספות מידע. דבר אינו נשלח אלינו או לאף אחד אחר. באנדרואיד הדבר נאכף ברמת מערכת ההפעלה: <strong>הגרסה המופצת נבנית ללא הרשאת אינטרנט</strong>, ולכן אין באפשרותה לפתוח חיבור לרשת.</p>
 
 <h3>פתיחת הגן ברכישה חד-פעמית (Google Play)</h3>
 <p>40 הלילות הראשונים שהגן צופה בהם הם בחינם. אחריהם אפשר לפתוח אותו ברכישה חד-פעמית ("תמיכה במפתח"). הרכישה מתבצעת כולה דרך Google Play, בטלפון, באפליקציית חנות Google Play:</p>
@@ -166,13 +170,13 @@
 <h3>הרשאות</h3>
 <p>אף אחת מההרשאות אינה מעבירה מידע. הרשאות הגן שמסומנות "רשות" מתבקשות רק אם רוצים בהן.</p>
 <ul>
-  <li><strong>התראות</strong> — הקריאה של הגן בשעת השינה, והודעה שקטה בזמן שהוא צופה בלילה.</li>
-  <li><strong>שעונים מעוררים ותזכורות</strong> — כדי שכל לילה יתחיל בדיוק בשעת השינה, גם כשהאפליקציה סגורה.</li>
+  <li><strong>התראות</strong> — הקריאה של הגן בשעת השינה, הודעה שקטה בזמן שהוא צופה בלילה, והתזכורות שנבחרו.</li>
+  <li><strong>שעונים מעוררים ותזכורות</strong> — כדי שכל לילה יתחיל בדיוק בשעת השינה, וכל תזכורת תופיע בזמן, גם כשהאפליקציה סגורה.</li>
   <li><strong>התראות במסך מלא</strong> — פתיחת הגן מעל מסך הנעילה בשעת השינה.</li>
   <li><strong>שירות חזית (שימוש מיוחד)</strong> — הצפייה בלילה: במשך שמונה שעות משעת השינה, רישום אם הטלפון נפתח.</li>
   <li><strong>הצגה מעל אפליקציות אחרות (רשות)</strong> — כדי שהגן ייפתח מעצמו בשעת השינה, ויחזור כשהמסך נכבה.</li>
   <li><strong>חיוב דרך Google Play</strong> — פתיחת הגן ברכישה חד-פעמית.</li>
-  <li><strong>הפעלה לאחר הדלקת הטלפון</strong> — כדי שהווידג'ט יתעדכן ושעת השינה של הגן תישאר מכוונת אחרי הפעלה מחדש.</li>
+  <li><strong>הפעלה לאחר הדלקת הטלפון</strong> — כדי שהווידג'ט יתעדכן ושעת השינה של הגן והתזכורות יישארו מכוונות אחרי הפעלה מחדש.</li>
   <li><strong>נעילת השכמה ושירות חזית</strong> — נוספות על ידי ספריית העבודה ברקע של אנדרואיד, כדי שסימון מהווידג'ט יישמר גם כשהאפליקציה סגורה.</li>
   <li><strong>צפייה במצב הרשת</strong> — נוספת על ידי אותה ספרייה; היא רק יודעת אם הטלפון מחובר, ובלי הרשאת אינטרנט אין באפשרות האפליקציה להתחבר.</li>
 </ul>
@@ -194,7 +198,7 @@
 </section>
 
 <footer>
-  Beholy · <a href="../">All app privacy policies</a>
+  Beholy · <a href="terms/">Terms of use</a> · <a href="../">All app privacy policies</a>
 </footer>
 
 </main>
