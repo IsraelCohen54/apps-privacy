@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeatChat Keeper — Telegram gruplarını temiz tutar</title>
+<meta name="description" content="Alım satım, kiralık, iş ilanı ve topluluk grupları için ücretsiz Telegram botu. Tekrarlanan gönderileri kaldırır (aynı metin, bağlantı veya fotoğraf), kişi başına gönderi sayısını sınırlar ve davet bağlantılarını engeller. Grubunuzda bot gürültüsü olmaz.">
+<link rel="canonical" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/tr/">
+<link rel="alternate" hreflang="en" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/">
+<link rel="alternate" hreflang="he" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/he/">
+<link rel="alternate" hreflang="ru" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/ru/">
+<link rel="alternate" hreflang="uk" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/uk/">
+<link rel="alternate" hreflang="ar" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/ar/">
+<link rel="alternate" hreflang="es" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/es/">
+<link rel="alternate" hreflang="pt" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/pt/">
+<link rel="alternate" hreflang="tr" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/tr/">
+<link rel="alternate" hreflang="id" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/id/">
+<link rel="alternate" hreflang="uz" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/uz/">
+<link rel="alternate" hreflang="x-default" href="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/">
+<meta property="og:title" content="NeatChat Keeper — Telegram gruplarını temiz tutar">
+<meta property="og:description" content="Alım satım, kiralık, iş ilanı ve topluluk grupları için ücretsiz Telegram botu. Tekrarlanan gönderileri kaldırır (aynı metin, bağlantı veya fotoğraf), kişi başına gönderi sayısını sınırlar ve davet bağlantılarını engeller. Grubunuzda bot gürültüsü olmaz.">
+<meta property="og:image" content="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/logo-512.png">
+<meta property="og:url" content="https://israelcohen54.github.io/apps-privacy/neatchat-keeper/about/tr/">
+<link rel="icon" href="../logo-512.png">
+<style>
+:root {
+    --bg: #ffffff; --fg: #1a1c1e; --muted: #5a5f66;
+    --rule: #e2e5e9; --accent: #2c5f8a; --card: #f5f7f9; --button: #1b6fd8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171a; --fg: #e6e8eb; --muted: #a0a6ad;
+      --rule: #2a2f35; --accent: #7fb3d9; --card: #1c2025; --button: #1b6fd8;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 2.5rem 1.25rem 4rem;
+    background: var(--bg); color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  main { max-width: 40rem; margin: 0 auto; }
+  header { display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem; }
+  header img { width: 72px; height: 72px; border-radius: 50%; flex: none; }
+  h1 { font-size: 1.6rem; margin: 0; }
+  .tagline { color: var(--muted); margin: .15rem 0 0; }
+  nav { margin: 1rem 0 2rem; }
+  nav { display: flex; flex-wrap: wrap; gap: .35rem 1rem; }
+  nav a { color: var(--accent); text-decoration: none; }
+  section { border-top: 1px solid var(--rule); padding-top: 1.5rem; margin-top: 2rem; }
+  h2 { font-size: 1.1rem; margin: 1.5rem 0 .5rem; }
+  ul { padding-inline-start: 1.25rem; }
+  li { margin: .3rem 0; }
+  .presets { display: grid; gap: .6rem; padding: 0; list-style: none; }
+  .presets li { background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: .7rem .9rem; margin: 0; }
+  .presets b { display: block; }
+  .cta { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.25rem 0 .5rem; }
+  .cta a {
+    display: inline-block; padding: .7rem 1.1rem; border-radius: 8px; font-weight: 600; text-decoration: none;
+    border: 1px solid var(--rule); color: var(--accent);
+  }
+  .cta a.primary { background: var(--button); border-color: var(--button); color: #fff; }
+  .small { color: var(--muted); font-size: .9rem; }
+  a { color: var(--accent); }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: .88rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="../logo-512.png" alt="">
+    <div>
+      <h1>NeatChat Keeper</h1>
+      <p class="tagline">Telegram gruplarını temiz tutar · <a href="https://t.me/NeatChatKeeperBot?start=src_web_tr" dir="ltr">@NeatChatKeeperBot</a></p>
+    </div>
+  </header>
+  <nav><a lang="en" hreflang="en" href="../">English</a><a lang="he" hreflang="he" href="../he/">עברית</a><a lang="ru" hreflang="ru" href="../ru/">Русский</a><a lang="uk" hreflang="uk" href="../uk/">Українська</a><a lang="ar" hreflang="ar" href="../ar/">العربية</a><a lang="es" hreflang="es" href="../es/">Español</a><a lang="pt" hreflang="pt" href="../pt/">Português</a><b lang="tr">Türkçe</b><a lang="id" hreflang="id" href="../id/">Bahasa Indonesia</a><a lang="uz" hreflang="uz" href="../uz/">Oʻzbekcha</a></nav>
+
+  <p>Aynı şeyin tekrar tekrar paylaşıldığı her grup için: alım satım, kiralık, iş ilanları, tanışma profilleri, etkinlikler ve topluluklar.</p>
+  <div class="cta">
+    <a class="primary" href="https://t.me/NeatChatKeeperBot?startgroup=src_web_tr&amp;admin=delete_messages">➕ Gruba ekle</a>
+    <a href="https://t.me/NeatChatKeeperBot?start=src_web_tr">Botu aç</a>
+  </div>
+  <ul>
+      <li><b>Aynı gönderinin ne sıklıkla paylaşılabileceğine siz karar verirsiniz.</b> Günde, haftada veya ayda bir: daha erken paylaşılan aynı metin, bağlantı, fotoğraf veya dosya kaldırılır. Yeni metinli ve yeni fotoğraflı ilan yeni gönderi sayılır.</li>
+      <li><b>Grubunuzda bot gürültüsü olmaz.</b> Nedenini yalnızca gönderisi kaldırılan kişi görür. Grupta bununla ilgili hiçbir şey paylaşılmaz.</li>
+      <li><b>Önce deneyin.</b> Bot 24 saat boyunca hiçbir şey silmez; kaldıracağı her gönderinin bir kopyasını size (veya kaydı alan yöneticiye) gönderir.</li>
+      <li><b>Geri alınabilir.</b> /log gönderin; kaldırılan her gönderinin bir kopyası, geri yükleme düğmesiyle size gelir.</li>
+      <li><b>Sınırlar ve bağlantılar.</b> Her kişinin günde kaç gönderi paylaşabileceğini belirleyin, başka grupların davet bağlantılarını engelleyin veya yalnızca onayladığınız sitelere izin verin.</li>
+      <li><b>Diğer botlarınızla birlikte çalışır.</b> Tek bir iş yapar; karşılama veya captcha botunuzu kullanmaya devam edebilirsiniz.</li>
+  </ul>
+
+  <h2>Tek dokunuşla başlayın</h2>
+  <ul class="presets">
+      <li><b>📋 İlan ve reklam</b>Satış, kiralık, iş, tanışma… 7 gün içindeki tekrarlar kaldırılır; davet bağlantıları engellenir.</li>
+      <li><b>💬 Topluluk sohbeti</b>3 gün içindeki tekrarlar kaldırılır; kısa metinler kontrol edilmez; bağlantılar serbest.</li>
+      <li><b>🛡 Sıkı</b>14 gün içindeki tekrarlar kaldırılır, kişi başı günde en çok 3 gönderi, davet bağlantıları engellenir.</li>
+      <li><b>🧪 Silmeden 24 saat dene</b>Botu açmadan önce neleri kaldıracağını görün.</li>
+  </ul>
+  <p>Temel özellikler ücretsizdir. Ücretli plan başladığında botun etkin olduğu gruplar bu planı 3 ay ücretsiz kullanır (ayrıntılar koşullarda). Her grup hâlihazırda kullandığı tüm ücretsiz özellikleri korur.</p>
+
+  <h2 id="rules">Kimin tekrarları sayılır: kesin kurallar</h2>
+  <ul>
+      <li><b>Otomatik (önerilen):</b> Metin, aynı kişiden gelirse tekrardır; uzun metin (100 karakter ve üzeri) kimden gelirse gelsin tekrardır. Tam bağlantı (sayfa yolunu da içeren) kimden gelirse gelsin; yalnızca site adı veya iletişim bağlantısı (example.com, wa.me, t.me/name) ise sadece aynı kişiden ve gönderinin kendine ait metni, fotoğrafı veya ürün bağlantısı yoksa. Fotoğraf veya dosya aynı kişiden her zaman, başkasından yalnızca aynı metinle ya da metinsiz gelirse tekrardır.</li>
+      <li><b>Aynı kişinin:</b> Yalnızca kişinin kendi tekrarları.</li>
+      <li><b>Herkesin:</b> Herhangi birinin gönderisinin tekrarı.</li>
+  </ul>
+  <p class="small">Minimum uzunluktan (varsayılan: 15 karakter) kısa metinler hiçbir zaman tekrar sayılmaz; yalnızca metin içeren yanıtlarda metin tekrarı hiçbir zaman kontrol edilmez. Her ilanda kullanılan bir fotoğraf (örneğin mağaza logosu) tekrar sayılır; albümde yalnızca o fotoğraf, metin ona ekliyse metinle birlikte kaldırılır. Yeniden yüklenen aynı fotoğraf yeni sayılabilir.</p>
+
+  <h2 id="privacy">Kısaca gizlilik</h2>
+  <ul>
+      <li>Bot hiçbir zaman mesaj, fotoğraf, ad veya telefon numarası saklamaz. Geri döndürülemez özet değerleri (hash) ve kimlik numaralarını saklar.</li>
+      <li>Çoğu grupta gönderilerle ilgili veriler 30 gün içinde silinir. Sizinle ilgili olanları silmek için bota /forgetme gönderin.</li>
+      <li>Reklam yok, veri satışı yok, yapay zekâ eğitimi yok.</li>
+  </ul>
+
+  <footer>
+    <a href="../../">Gizlilik politikasının tamamı</a> (İngilizce) · <a href="../../terms/">Kullanım koşulları</a> (İngilizce) · <a href="mailto:hartk11@gmail.com">hartk11@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>

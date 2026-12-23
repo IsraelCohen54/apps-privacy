@@ -45,7 +45,7 @@
 <body>
 <main>
   <h1>NeatChat Keeper — Privacy Policy</h1>
-  <p class="meta">Telegram bot <a href="https://t.me/NeatChatKeeperBot">@NeatChatKeeperBot</a> · Version 1.0 · Effective: November 4, 2026</p>
+  <p class="meta">Telegram bot <a href="https://t.me/NeatChatKeeperBot">@NeatChatKeeperBot</a> · Version 1.1 · Effective: December 23, 2026</p>
   <nav><a href="#en">English</a><a lang="he" href="#he">עברית</a><a lang="ru" href="#ru">Русский</a><a href="./terms/">Terms</a><a href="./about/">About</a></nav>
 
   <!-- ============================== ENGLISH ============================== -->
@@ -55,8 +55,8 @@
       <ul>
         <li>The bot reads messages in groups whose admins added it, to remove repeated posts and apply the group's rules.</li>
         <li>It keeps one-way fingerprints (hashes) and IDs. It never stores message text, photos, names, usernames or phone numbers.</li>
-        <li>Most data is deleted within 30 days. Send <code>/forgetme</code> to delete what is linked to you.</li>
-        <li>No ads, no analytics, no AI training, no sale of data.</li>
+        <li>In most groups, data about posts is deleted within 30 days. Send <code>/forgetme</code> to delete what is linked to you.</li>
+        <li>No ads, no outside analytics services, no AI training, no sale of data.</li>
       </ul>
     </div>
 
@@ -70,19 +70,22 @@
     <div class="wrap"><table>
       <tr><th>Data</th><th>Purpose</th><th>Legal basis</th><th>Kept for</th></tr>
       <tr><td>Messages in the group, as delivered by Telegram</td><td>Computing fingerprints and checking the group's rules</td><td>Legitimate interest: keeping the group clean, as its admin asked</td><td>Not stored. Processed in memory only</td></tr>
-      <tr><td>Fingerprints: SHA-256 hashes of normalized text and links; Telegram file IDs of photos and files; with group ID, sender's user ID, message ID and time</td><td>Recognizing repeated posts</td><td>Legitimate interest (as above)</td><td>The group's repeat window (deleted every few hours), at most 30 days</td></tr>
+      <tr><td>Fingerprints: SHA-256 hashes of normalized text and links; Telegram file IDs of photos and files; with group ID, sender's user ID, message ID and time</td><td>Recognizing repeated posts</td><td>Legitimate interest (as above)</td><td>The group's repeat window (deleted every few hours): at most 30 days, or at most 365 days in a group where long periods are turned on</td></tr>
       <tr><td>Post-limit records: group ID, user ID, message ID, time; for photo albums, the album ID and whether it was over the limit</td><td>Applying a "posts per 24 hours" limit</td><td>Legitimate interest (as above)</td><td>About 24 hours</td></tr>
       <tr><td>Removal records: group ID, message ID, time</td><td>Handling each removal once, even if Telegram sends the same message twice</td><td>Legitimate interest (as above)</td><td>2 days</td></tr>
       <tr><td>Album records: group ID, album ID, the album's first message ID, a hash of the album's caption, time</td><td>Judging a photo album as one post (its caption sits on one photo only); recognizing the same album sent again; one notice per album</td><td>Legitimate interest (as above)</td><td>2 days</td></tr>
       <tr><td>Log rate: group ID, time (minute), number of removals in that minute, the ID of the summary message in the log admin's chat</td><td>Keeping the admin log short during a flood (a summary instead of many copies)</td><td>Legitimate interest (as above)</td><td>A few hours</td></tr>
-      <tr><td>Group data: settings, allowed sites and invite links, member count, the ID of the group's linked channel; user IDs and app languages of the person who added the bot and of admins who turned on the log, started a test or receive the weekly report; user IDs of admins who made it an admin, changed its rights or used admin commands</td><td>Running the bot for the group, admin menus, weekly reports</td><td>Performance of the service the admin requested</td><td>While the bot is in the group; deleted 90 days after it is removed, or about 9 months after the group's last message</td></tr>
+      <tr><td>Group data: settings, allowed sites and invite links, member count, the ID of the group's linked channel; user IDs and app languages of the person who added the bot and of admins who turned on the log, started a test or receive the weekly report; a short code for the link the group came through (for example, which catalog); user IDs of admins who made it an admin, changed its rights or used admin commands</td><td>Running the bot for the group, admin menus, weekly reports</td><td>Performance of the service the admin requested</td><td>While the bot is in the group; deleted 90 days after it is removed, or about 9 months after the group's last message</td></tr>
       <tr><td>Admin checks: whether a user (an admin or a member) is an admin of a group</td><td>Allowing admin commands only to admins, and exempting admins from the group's rules</td><td>Legitimate interest (security)</td><td>About 1 day</td></tr>
       <tr><td>Counts: removals per group per day; the bot's total daily usage</td><td>Reports to admins; keeping the service within its limits</td><td>Legitimate interest</td><td>40 days (per group); 90 days (usage)</td></tr>
       <tr><td>Exit survey: how many admins chose each answer</td><td>Improving the bot</td><td>Not personal data (no IDs are stored)</td><td>Indefinitely</td></tr>
+      <tr><td>Link totals: how many times the bot was opened through each of our links</td><td>Learning where groups hear about the bot</td><td>Not personal data (no IDs are stored)</td><td>Indefinitely</td></tr>
+      <tr><td>Blocked groups: group ID and date, for groups we asked the bot to leave (abuse, or places where the service isn't offered)</td><td>Keeping the bot out of these groups</td><td>Legitimate interest; legal obligation</td><td>Until the block is lifted</td></tr>
+      <tr><td>In groups with extra features turned on: a member's own post limit (member's and admin's user IDs, limit, date); how many of a member's posts were removed in 24 hours and when they were muted</td><td>Applying the limits and the "repeat offenders" rule an admin chose</td><td>Legitimate interest (as above)</td><td>Limit: until an admin removes it or the group's data is deleted; counts: about 2 days, after a mute 7 days</td></tr>
       <tr><td>If paid features are offered: transaction ID, item, date, payer's user ID, group ID</td><td>Providing the purchase, refunds, accounting</td><td>Contract; legal obligation (tax records)</td><td>As tax law requires (up to 7 years)</td></tr>
     </table></div>
     <p>Fingerprints can't be turned back into the message, but because they are stored with user IDs we treat them as personal data and protect them as such.</p>
-    <p><strong>Admin log.</strong> If a group admin turns on the log (<code>/log</code>), each removed message (in test mode: each message that would have been removed) is copied into that admin's private Telegram chat with the bot. These copies live in Telegram, not in our database; the admin can delete them there.</p>
+    <p><strong>Admin log.</strong> If a group admin turns on the log (<code>/log</code>), each removed message (in test mode: each message that would have been removed) is copied into that admin's private Telegram chat with the bot. These copies live in Telegram, not in our database; the admin can delete them there. If an admin starts a 24-hour test and no log is on, that admin gets a copy of each message that would have been removed in the same way. Once each time the bot is added to a group, when it removes a post there for the first time and no log is on, the admin who added the bot gets that one post in the same way, with a button to restore it, so they can check that the bot works as they want.</p>
     <p><strong>Providing data is voluntary.</strong> No law requires you to give us data. If you object, the bot cannot moderate your messages in that group, and an admin may choose another tool.</p>
 
     <h2>4. What we never do</h2>
@@ -106,7 +109,7 @@
     <h2>7. Your rights</h2>
     <p>Depending on where you live, you can ask for access to your data, a copy, correction, deletion, restriction, or to object to processing, and you can withdraw consent where we rely on it.</p>
     <ul>
-      <li><strong>Delete now:</strong> send <code>/forgetme</code> to the bot (private chat or group). Records linked to your user ID are deleted immediately, except fingerprints of your recent posts and post-limit records: these stay until they expire (at most 30 days and 24 hours), so the deletion can't be used to repost the same ad or reset a limit.</li>
+      <li><strong>Delete now:</strong> send <code>/forgetme</code> to the bot (private chat or group). Records linked to your user ID are deleted immediately, except fingerprints of your recent posts (at most 30 days, or 365 in a group where long periods are turned on), post-limit records (24 hours) and, in groups with extra features, the count of your removed posts (about 2 days, 7 after a mute) and a personal post limit an admin set for you (until an admin removes it). These stay for the time shown, so the deletion can't be used to repost the same ad, reset a limit or escape a mute.</li>
       <li><strong>Anything else:</strong> email <a href="mailto:hartk11@gmail.com">hartk11@gmail.com</a>. We store no names, usernames or contact details, so we can't confirm who sent an email. This is why requests linked to your Telegram account go through the bot, where Telegram confirms it is you: <code>/mydata</code> shows what kinds of data are stored about you, with counts, and <code>/forgetme</code> (above) deletes it. For other requests, write to us; we will explain what we hold and how it can be handled, but we won't give out data linked to a Telegram ID based on an email alone. It is free, and we answer within 30 days.</li>
       <li><strong>What deletion can't reach:</strong> copies in admins' Telegram chats (the admin can delete them), anonymous counts, and records the law requires us to keep.</li>
       <li><strong>Complaints:</strong> you may complain to your data protection authority, for example Israel's Privacy Protection Authority, your EU supervisory authority, the UK ICO, or Brazil's ANPD. We'd appreciate the chance to fix the issue first.</li>
@@ -132,8 +135,8 @@
       <ul>
         <li>הבוט קורא הודעות בקבוצות שמנהליהן הוסיפו אותו, כדי למחוק פרסומים חוזרים ולהפעיל את כללי הקבוצה.</li>
         <li>הוא שומר טביעות חד-כיווניות (גיבוב) ומזהים. הוא לעולם לא שומר את תוכן ההודעות, תמונות, שמות, שמות משתמש או מספרי טלפון.</li>
-        <li>רוב המידע נמחק תוך 30 יום. שלחו <code>/forgetme</code> כדי למחוק את מה שקשור אליכם.</li>
-        <li>בלי פרסומות, בלי כלי אנליטיקה, בלי אימון בינה מלאכותית, בלי מכירת מידע.</li>
+        <li>ברוב הקבוצות, מידע על פרסומים נמחק תוך 30 יום. שלחו <code>/forgetme</code> כדי למחוק את מה שקשור אליכם.</li>
+        <li>בלי פרסומות, בלי שירותי אנליטיקה חיצוניים, בלי אימון בינה מלאכותית, בלי מכירת מידע.</li>
       </ul>
     </div>
 
@@ -147,19 +150,22 @@
     <div class="wrap"><table>
       <tr><th>מידע</th><th>מטרה</th><th>בסיס חוקי</th><th>משך שמירה</th></tr>
       <tr><td>הודעות בקבוצה, כפי שטלגרם מעבירה אותן</td><td>חישוב טביעות ובדיקת כללי הקבוצה</td><td>אינטרס לגיטימי: שמירה על קבוצה נקייה, לבקשת המנהל</td><td>לא נשמרות. מעובדות בזיכרון בלבד</td></tr>
-      <tr><td>טביעות: גיבוב SHA-256 של טקסט וקישורים מנורמלים; מזהי קבצים של טלגרם עבור תמונות וקבצים; יחד עם מזהה הקבוצה, מזהה המשתמש של השולח, מזהה ההודעה והזמן</td><td>זיהוי פרסומים חוזרים</td><td>אינטרס לגיטימי (כנ"ל)</td><td>לפי חלון הכפילויות של הקבוצה (נמחקות כל כמה שעות), עד 30 יום</td></tr>
+      <tr><td>טביעות: גיבוב SHA-256 של טקסט וקישורים מנורמלים; מזהי קבצים של טלגרם עבור תמונות וקבצים; יחד עם מזהה הקבוצה, מזהה המשתמש של השולח, מזהה ההודעה והזמן</td><td>זיהוי פרסומים חוזרים</td><td>אינטרס לגיטימי (כנ"ל)</td><td>לפי חלון הכפילויות של הקבוצה (נמחקות כל כמה שעות): עד 30 יום, או עד 365 יום בקבוצה שהופעלו בה תקופות ארוכות</td></tr>
       <tr><td>רישומי מגבלת פרסומים: מזהה קבוצה, מזהה משתמש, מזהה הודעה, זמן; באלבומי תמונות, מזהה האלבום והאם חרג מהמגבלה</td><td>הפעלת מגבלת "פרסומים ל-24 שעות"</td><td>אינטרס לגיטימי (כנ"ל)</td><td>כ-24 שעות</td></tr>
       <tr><td>רישומי מחיקה: מזהה קבוצה, מזהה הודעה, זמן</td><td>טיפול בכל מחיקה פעם אחת, גם אם טלגרם שולחת את אותה הודעה פעמיים</td><td>אינטרס לגיטימי (כנ"ל)</td><td>יומיים</td></tr>
       <tr><td>רישומי אלבומים: מזהה קבוצה, מזהה אלבום, מזהה ההודעה הראשונה באלבום, גיבוב של כיתוב האלבום, זמן</td><td>טיפול באלבום תמונות כפרסום אחד (הכיתוב מופיע על תמונה אחת בלבד); זיהוי אותו אלבום שנשלח שוב; הודעה אחת לכל אלבום</td><td>אינטרס לגיטימי (כנ"ל)</td><td>יומיים</td></tr>
       <tr><td>קצב יומן: מזהה קבוצה, זמן (דקה), מספר המחיקות באותה דקה, מזהה הודעת הסיכום בצ'אט של מנהל היומן</td><td>שמירה על יומן מנהל קצר בזמן הצפה (סיכום במקום עותקים רבים)</td><td>אינטרס לגיטימי (כנ"ל)</td><td>כמה שעות</td></tr>
-      <tr><td>מידע על הקבוצה: הגדרות, אתרים וקישורי הזמנה מאושרים, מספר חברים, מזהה הערוץ המקושר לקבוצה; מזהי משתמש ושפות אפליקציה של מי שהוסיף את הבוט ושל מנהלים שהפעילו את היומן, התחילו ניסיון או מקבלים את הדוח השבועי; מזהי משתמש של מנהלים שהפכו אותו למנהל, שינו את הרשאותיו או השתמשו בפקודות מנהל</td><td>הפעלת הבוט בקבוצה, תפריטי מנהל, דוחות שבועיים</td><td>מתן השירות שהמנהל ביקש</td><td>כל עוד הבוט בקבוצה; נמחק 90 יום אחרי שהוציאו אותו, או כ-9 חודשים אחרי ההודעה האחרונה בקבוצה</td></tr>
+      <tr><td>מידע על הקבוצה: הגדרות, אתרים וקישורי הזמנה מאושרים, מספר חברים, מזהה הערוץ המקושר לקבוצה; מזהי משתמש ושפות אפליקציה של מי שהוסיף את הבוט ושל מנהלים שהפעילו את היומן, התחילו ניסיון או מקבלים את הדוח השבועי; קוד קצר של הקישור שדרכו הקבוצה הגיעה (למשל, מאיזה קטלוג); מזהי משתמש של מנהלים שהפכו אותו למנהל, שינו את הרשאותיו או השתמשו בפקודות מנהל</td><td>הפעלת הבוט בקבוצה, תפריטי מנהל, דוחות שבועיים</td><td>מתן השירות שהמנהל ביקש</td><td>כל עוד הבוט בקבוצה; נמחק 90 יום אחרי שהוציאו אותו, או כ-9 חודשים אחרי ההודעה האחרונה בקבוצה</td></tr>
       <tr><td>בדיקות מנהל: האם משתמש (מנהל או חבר) הוא מנהל בקבוצה</td><td>לאפשר פקודות מנהל רק למנהלים, ולפטור מנהלים מכללי הקבוצה</td><td>אינטרס לגיטימי (אבטחה)</td><td>כיום אחד</td></tr>
       <tr><td>ספירות: מחיקות לכל קבוצה ביום; השימוש היומי הכולל בבוט</td><td>דוחות למנהלים; שמירה על השירות בתוך מגבלותיו</td><td>אינטרס לגיטימי</td><td>40 יום (לכל קבוצה); 90 יום (שימוש)</td></tr>
       <tr><td>סקר עזיבה: כמה מנהלים בחרו כל תשובה</td><td>שיפור הבוט</td><td>אינו מידע אישי (לא נשמרים מזהים)</td><td>ללא הגבלה</td></tr>
+      <tr><td>סיכומי קישורים: כמה פעמים הבוט נפתח דרך כל אחד מהקישורים שלנו</td><td>להבין מאיפה קבוצות מגיעות לבוט</td><td>אינו מידע אישי (לא נשמרים מזהים)</td><td>ללא הגבלה</td></tr>
+      <tr><td>קבוצות חסומות: מזהה קבוצה ותאריך, לקבוצות שביקשנו מהבוט לעזוב (שימוש לרעה, או מקומות שבהם השירות אינו מוצע)</td><td>שהבוט לא יחזור לקבוצות האלה</td><td>אינטרס לגיטימי; חובה חוקית</td><td>עד שהחסימה מוסרת</td></tr>
+      <tr><td>בקבוצות שהופעלו בהן תכונות נוספות: מגבלת פרסומים אישית לחבר (מזהי המשתמש של החבר ושל המנהל, המגבלה, תאריך); כמה פרסומים של חבר נמחקו ב-24 שעות ומתי הושתק</td><td>הפעלת המגבלות וכלל "מפרסמים חוזרים" שמנהל בחר</td><td>אינטרס לגיטימי (כנ"ל)</td><td>מגבלה: עד שמנהל מסיר אותה או שנתוני הקבוצה נמחקים; ספירות: כיומיים, אחרי השתקה 7 ימים</td></tr>
       <tr><td>אם יוצעו תכונות בתשלום: מזהה עסקה, פריט, תאריך, מזהה המשתמש המשלם, מזהה הקבוצה</td><td>מתן הרכישה, החזרים, הנהלת חשבונות</td><td>חוזה; חובה חוקית (רישומי מס)</td><td>כפי שדיני המס מחייבים (עד 7 שנים)</td></tr>
     </table></div>
     <p>אי אפשר לשחזר הודעה מטביעה, אבל מכיוון שהטביעות נשמרות יחד עם מזהי משתמש, אנחנו מתייחסים אליהן כמידע אישי ומגנים עליהן בהתאם.</p>
-    <p><strong>יומן מנהלים.</strong> אם מנהל בקבוצה מפעיל את היומן (<code>/log</code>), כל הודעה שנמחקה (במצב ניסיון: כל הודעה שהייתה נמחקת) מועתקת לצ'אט הפרטי של אותו מנהל עם הבוט בטלגרם. ההעתקים נמצאים בטלגרם, לא במאגר שלנו; המנהל יכול למחוק אותם שם.</p>
+    <p><strong>יומן מנהלים.</strong> אם מנהל בקבוצה מפעיל את היומן (<code>/log</code>), כל הודעה שנמחקה (במצב ניסיון: כל הודעה שהייתה נמחקת) מועתקת לצ'אט הפרטי של אותו מנהל עם הבוט בטלגרם. ההעתקים נמצאים בטלגרם, לא במאגר שלנו; המנהל יכול למחוק אותם שם. אם מנהל מתחיל ניסיון של 24 שעות והיומן כבוי, אותו מנהל מקבל באותה דרך עותק של כל הודעה שהייתה נמחקת. פעם אחת בכל הוספה של הבוט לקבוצה, כשהוא מוחק בה פרסום בפעם הראשונה והיומן כבוי, המנהל שהוסיף את הבוט מקבל את הפרסום האחד הזה באותה דרך, עם כפתור שחזור, כדי לבדוק שהבוט פועל כרצונו.</p>
     <p><strong>מסירת המידע היא מרצון.</strong> אין חובה חוקית למסור לנו מידע. אם תתנגדו, הבוט לא יוכל לנהל את ההודעות שלכם בקבוצה, והמנהל רשאי לבחור כלי אחר.</p>
 
     <h2>4. מה אנחנו לעולם לא עושים</h2>
@@ -183,7 +189,7 @@
     <h2>7. הזכויות שלכם</h2>
     <p>בהתאם למקום מגוריכם, אתם יכולים לבקש לעיין במידע, לקבל עותק, לתקן, למחוק, להגביל או להתנגד לעיבוד, ולחזור בכם מהסכמה כשאנחנו מסתמכים עליה.</p>
     <ul>
-      <li><strong>מחיקה מיידית:</strong> שלחו לבוט <code>/forgetme</code> (בצ'אט פרטי או בקבוצה). רשומות שקשורות למזהה המשתמש שלכם נמחקות מיד, חוץ מטביעות של הפרסומים האחרונים שלכם ורישומי מגבלת פרסומים: אלה נשמרים עד שיפוג תוקפם (עד 30 יום ו-24 שעות), כדי שאי אפשר יהיה להשתמש במחיקה כדי לפרסם שוב את אותה מודעה או לאפס מגבלה.</li>
+      <li><strong>מחיקה מיידית:</strong> שלחו לבוט <code>/forgetme</code> (בצ'אט פרטי או בקבוצה). רשומות שקשורות למזהה המשתמש שלכם נמחקות מיד, חוץ מטביעות של הפרסומים האחרונים שלכם (עד 30 יום, או 365 בקבוצה שהופעלו בה תקופות ארוכות), רישומי מגבלת פרסומים (24 שעות), ובקבוצות עם תכונות נוספות גם ספירת הפרסומים שלכם שנמחקו (כיומיים, 7 ימים אחרי השתקה) ומגבלת פרסומים אישית שמנהל קבע לכם (עד שמנהל מסיר אותה). אלה נשמרים לזמן שצוין, כדי שאי אפשר יהיה להשתמש במחיקה כדי לפרסם שוב את אותה מודעה, לאפס מגבלה או לעקוף השתקה.</li>
       <li><strong>כל בקשה אחרת:</strong> כתבו ל-<a href="mailto:hartk11@gmail.com">hartk11@gmail.com</a>. איננו שומרים שמות, שמות משתמש או פרטי קשר, ולכן איננו יכולים לוודא מי שלח מייל. מסיבה זו בקשות הקשורות לחשבון הטלגרם שלכם נעשות דרך הבוט, שבו טלגרם מאשרת שזה אתם: <code>/mydata</code> מציג אילו סוגי מידע נשמרים עליכם, עם מספרים, ו-<code>/forgetme</code> (למעלה) מוחק אותו. בבקשות אחרות כתבו לנו; נסביר מה נשמר ואיך אפשר לטפל בזה, אך לא נמסור מידע המקושר למזהה טלגרם על סמך מייל בלבד. זה בחינם, ונשיב תוך 30 יום.</li>
       <li><strong>מה מחיקה לא משיגה:</strong> העתקים בצ'אטים של מנהלים בטלגרם (המנהל יכול למחוק אותם), ספירות אנונימיות, ורישומים שהחוק מחייב לשמור.</li>
       <li><strong>תלונות:</strong> אפשר להתלונן לרשות להגנת המידע במקום מגוריכם, לדוגמה הרשות להגנת הפרטיות בישראל, רשות פיקוח באיחוד האירופי, ה-ICO בבריטניה או ה-ANPD בברזיל. נשמח להזדמנות לתקן קודם.</li>
@@ -209,8 +215,8 @@
       <ul>
         <li>Бот читает сообщения в группах, куда его добавили администраторы, чтобы удалять повторы и применять правила группы.</li>
         <li>Он хранит односторонние отпечатки (хеши) и идентификаторы. Он никогда не хранит текст сообщений, фото, имена, юзернеймы или номера телефонов.</li>
-        <li>Большинство данных удаляется в течение 30 дней. Отправьте <code>/forgetme</code>, чтобы удалить то, что связано с вами.</li>
-        <li>Без рекламы, без систем аналитики, без обучения ИИ, без продажи данных.</li>
+        <li>В большинстве групп данные о публикациях удаляются в течение 30 дней. Отправьте <code>/forgetme</code>, чтобы удалить то, что связано с вами.</li>
+        <li>Без рекламы, без сторонних сервисов аналитики, без обучения ИИ, без продажи данных.</li>
       </ul>
     </div>
 
@@ -224,19 +230,22 @@
     <div class="wrap"><table>
       <tr><th>Данные</th><th>Цель</th><th>Правовое основание</th><th>Срок хранения</th></tr>
       <tr><td>Сообщения в группе, как их передаёт Telegram</td><td>Вычисление отпечатков и проверка правил группы</td><td>Законный интерес: чистота группы по просьбе её администратора</td><td>Не хранятся. Обрабатываются только в памяти</td></tr>
-      <tr><td>Отпечатки: хеши SHA-256 нормализованного текста и ссылок; идентификаторы файлов Telegram для фото и файлов; вместе с ID группы, ID отправителя, ID сообщения и временем</td><td>Распознавание повторов</td><td>Законный интерес (см. выше)</td><td>Окно повторов группы (удаляются каждые несколько часов), не более 30 дней</td></tr>
+      <tr><td>Отпечатки: хеши SHA-256 нормализованного текста и ссылок; идентификаторы файлов Telegram для фото и файлов; вместе с ID группы, ID отправителя, ID сообщения и временем</td><td>Распознавание повторов</td><td>Законный интерес (см. выше)</td><td>Окно повторов группы (удаляются каждые несколько часов): не более 30 дней или не более 365 дней в группе, где включены длинные сроки</td></tr>
       <tr><td>Записи лимита публикаций: ID группы, ID пользователя, ID сообщения, время; для фотоальбомов — ID альбома и превышен ли лимит</td><td>Применение лимита «публикаций за 24 часа»</td><td>Законный интерес (см. выше)</td><td>Около 24 часов</td></tr>
       <tr><td>Записи об удалении: ID группы, ID сообщения, время</td><td>Обработка каждого удаления один раз, даже если Telegram пришлёт то же сообщение дважды</td><td>Законный интерес (см. выше)</td><td>2 дня</td></tr>
       <tr><td>Записи об альбомах: ID группы, ID альбома, ID первого сообщения альбома, хеш подписи альбома, время</td><td>Оценка фотоальбома как одной публикации (подпись есть только у одного фото); распознавание повторно отправленного альбома; одно уведомление на альбом</td><td>Законный интерес (см. выше)</td><td>2 дня</td></tr>
       <tr><td>Частота журнала: ID группы, время (минута), число удалений за эту минуту, ID итогового сообщения в чате администратора журнала</td><td>Короткий журнал во время наплыва (итог вместо множества копий)</td><td>Законный интерес (см. выше)</td><td>Несколько часов</td></tr>
-      <tr><td>Данные группы: настройки, разрешённые сайты и ссылки-приглашения, число участников, ID привязанного канала; ID и языки приложения того, кто добавил бота, и администраторов, включивших журнал, начавших тест или получающих еженедельный отчёт; ID администраторов, сделавших его администратором, изменивших его права или использовавших команды</td><td>Работа бота в группе, меню администратора, еженедельные отчёты</td><td>Оказание услуги, запрошенной администратором</td><td>Пока бот в группе; удаляются через 90 дней после удаления бота или примерно через 9 месяцев после последнего сообщения в группе</td></tr>
+      <tr><td>Данные группы: настройки, разрешённые сайты и ссылки-приглашения, число участников, ID привязанного канала; ID и языки приложения того, кто добавил бота, и администраторов, включивших журнал, начавших тест или получающих еженедельный отчёт; короткий код ссылки, по которой пришла группа (например, из какого каталога); ID администраторов, сделавших его администратором, изменивших его права или использовавших команды</td><td>Работа бота в группе, меню администратора, еженедельные отчёты</td><td>Оказание услуги, запрошенной администратором</td><td>Пока бот в группе; удаляются через 90 дней после удаления бота или примерно через 9 месяцев после последнего сообщения в группе</td></tr>
       <tr><td>Проверки администратора: является ли пользователь (администратор или участник) администратором группы</td><td>Разрешать команды администратора только администраторам и освобождать администраторов от правил группы</td><td>Законный интерес (безопасность)</td><td>Около 1 дня</td></tr>
       <tr><td>Счётчики: удаления по группе за день; общее ежедневное использование бота</td><td>Отчёты администраторам; работа сервиса в пределах лимитов</td><td>Законный интерес</td><td>40 дней (по группе); 90 дней (использование)</td></tr>
       <tr><td>Опрос при удалении бота: сколько администраторов выбрали каждый ответ</td><td>Улучшение бота</td><td>Не персональные данные (ID не хранятся)</td><td>Бессрочно</td></tr>
+      <tr><td>Итоги по ссылкам: сколько раз бота открыли по каждой из наших ссылок</td><td>Понять, откуда группы узнают о боте</td><td>Не персональные данные (ID не хранятся)</td><td>Бессрочно</td></tr>
+      <tr><td>Заблокированные группы: ID группы и дата — для групп, которые бот покинул по нашему решению (злоупотребления или места, где сервис не предлагается)</td><td>Чтобы бот не возвращался в эти группы</td><td>Законный интерес; обязанность по закону</td><td>До снятия блокировки</td></tr>
+      <tr><td>В группах с дополнительными функциями: личный лимит публикаций участника (ID участника и администратора, лимит, дата); сколько публикаций участника удалено за 24 часа и когда ему запретили писать</td><td>Применение лимитов и правила о повторных нарушениях, выбранных администратором</td><td>Законный интерес (см. выше)</td><td>Лимит: пока администратор его не снимет или данные группы не будут удалены; счётчики: около 2 дней, после запрета писать — 7 дней</td></tr>
       <tr><td>Если появятся платные функции: ID транзакции, товар, дата, ID плательщика, ID группы</td><td>Предоставление покупки, возвраты, учёт</td><td>Договор; обязанность по закону (налоговый учёт)</td><td>Столько, сколько требует налоговое право (до 7 лет)</td></tr>
     </table></div>
     <p>По отпечатку невозможно восстановить сообщение, но поскольку отпечатки хранятся вместе с ID пользователей, мы считаем их персональными данными и защищаем соответственно.</p>
-    <p><strong>Журнал администратора.</strong> Если администратор включает журнал (<code>/log</code>), каждое удалённое сообщение (в тестовом режиме — каждое, которое было бы удалено) копируется в его личный чат с ботом в Telegram. Эти копии находятся в Telegram, а не в нашей базе; администратор может удалить их там.</p>
+    <p><strong>Журнал администратора.</strong> Если администратор включает журнал (<code>/log</code>), каждое удалённое сообщение (в тестовом режиме — каждое, которое было бы удалено) копируется в его личный чат с ботом в Telegram. Эти копии находятся в Telegram, а не в нашей базе; администратор может удалить их там. Если администратор запускает тест на 24 часа, а журнал выключен, он таким же образом получает копию каждого сообщения, которое было бы удалено. Один раз при каждом добавлении бота в группу, когда он впервые удаляет в ней публикацию, а журнал выключен, администратор, добавивший бота, получает эту одну публикацию таким же образом, с кнопкой восстановления, чтобы проверить, что бот работает так, как нужно.</p>
     <p><strong>Предоставление данных добровольно.</strong> Закон не обязывает вас передавать нам данные. Если вы возражаете, бот не сможет модерировать ваши сообщения в этой группе, и администратор может выбрать другой инструмент.</p>
 
     <h2>4. Чего мы никогда не делаем</h2>
@@ -260,7 +269,7 @@
     <h2>7. Ваши права</h2>
     <p>В зависимости от места проживания вы можете запросить доступ к данным, их копию, исправление, удаление, ограничение или возразить против обработки, а также отозвать согласие, если мы на него опираемся.</p>
     <ul>
-      <li><strong>Удалить сейчас:</strong> отправьте боту <code>/forgetme</code> (в личном чате или в группе). Записи, связанные с вашим ID, удаляются сразу, кроме отпечатков ваших последних публикаций и записей лимита: они хранятся до истечения срока (не более 30 дней и 24 часов), чтобы удаление нельзя было использовать для повторной публикации того же объявления или сброса лимита.</li>
+      <li><strong>Удалить сейчас:</strong> отправьте боту <code>/forgetme</code> (в личном чате или в группе). Записи, связанные с вашим ID, удаляются сразу, кроме отпечатков ваших последних публикаций (не более 30 дней или 365 в группе, где включены длинные сроки), записей лимита (24 часа), а в группах с дополнительными функциями — и счётчика ваших удалённых публикаций (около 2 дней, 7 после запрета писать) и личного лимита, который вам задал администратор (пока администратор его не снимет). Они хранятся указанный срок, чтобы удаление нельзя было использовать для повторной публикации того же объявления, сброса лимита или обхода запрета писать.</li>
       <li><strong>Любой другой запрос:</strong> напишите на <a href="mailto:hartk11@gmail.com">hartk11@gmail.com</a>. Мы не храним имён, юзернеймов и контактов, поэтому не можем проверить, кто прислал письмо. Именно поэтому запросы, связанные с вашим аккаунтом Telegram, идут через бота, где Telegram подтверждает, что это вы: <code>/mydata</code> показывает, какие данные о вас хранятся, с количеством, а <code>/forgetme</code> (см. выше) удаляет это. По другим запросам напишите нам: мы объясним, что хранится и что можно сделать, но не передадим данные, связанные с ID в Telegram, только на основании письма. Это бесплатно, ответ — в течение 30 дней.</li>
       <li><strong>Что удаление не затрагивает:</strong> копии в чатах администраторов в Telegram (администратор может их удалить), анонимные счётчики и записи, которые закон обязывает хранить.</li>
       <li><strong>Жалобы:</strong> вы можете обратиться в орган по защите данных, например в Управление по защите частной жизни Израиля, надзорный орган ЕС, ICO в Великобритании или ANPD в Бразилии. Будем благодарны, если сначала дадите нам возможность всё исправить.</li>
