@@ -15,6 +15,7 @@ and an index the reviewer has to navigate is a common rejection cause.
 ```
 index.html                    → landing page (lists the apps)
 zmanim-alarm/index.html       → https://israelcohen54.github.io/apps-privacy/zmanim-alarm/
+zmanim-alarm/terms/index.html → https://israelcohen54.github.io/apps-privacy/zmanim-alarm/terms/
 beholy/index.html             → https://israelcohen54.github.io/apps-privacy/beholy/
 beholy/terms/index.html       → https://israelcohen54.github.io/apps-privacy/beholy/terms/
 jhousehold/terms/index.html   → https://israelcohen54.github.io/apps-privacy/jhousehold/terms/
