@@ -19,6 +19,7 @@ beholy/index.html             → https://israelcohen54.github.io/apps-privacy/b
 beholy/terms/index.html       → https://israelcohen54.github.io/apps-privacy/beholy/terms/
 jhousehold/terms/index.html   → https://israelcohen54.github.io/apps-privacy/jhousehold/terms/
 daily-wallpaper/index.html    → https://israelcohen54.github.io/apps-privacy/daily-wallpaper/
+daily-wallpaper/terms/index.html → https://israelcohen54.github.io/apps-privacy/daily-wallpaper/terms/
 healthy-reminders/index.html  → https://israelcohen54.github.io/apps-privacy/healthy-reminders/
 neatchat-keeper/index.html    → https://israelcohen54.github.io/apps-privacy/neatchat-keeper/
 ```
